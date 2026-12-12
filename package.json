@@ -1,0 +1,12 @@
+{
+  "name": "lairs-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lairs base game two-player online web version (private, non-commercial)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-tests.js"
+  },
+  "engines": { "node": ">=18" }
+}
