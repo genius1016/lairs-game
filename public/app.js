@@ -49,8 +49,8 @@ function featureHTML(f,known){
  if(f==='chest')return`<img class="feat" src="/assets/chest.png" alt="宝箱"><span class="feat-label">宝箱</span>`;
  if(f==='monster')return`<img class="feat" src="/assets/monster-token.webp" alt="怪物"><span class="feat-label">怪物</span>${known&&known.monsterTarget?`<span class="mtarget">${known.monsterTarget}</span>`:''}`;
  if(f==='trap')return`<img class="feat" src="/assets/trap-tile.webp" alt="陷阱"><span class="feat-label">陷阱</span>`;
- if(f==='start')return`<span class="badge start">入</span><span class="feat-label">起点</span>`;
- if(f==='exit')return`<span class="badge exit">出</span><span class="feat-label">出口</span>`;
+ if(f==='start')return`<span class="badge start">In</span>`;
+ if(f==='exit')return`<span class="badge exit">Out</span>`;
  return'';
 }
 function wallClasses(walls){return walls.map((w,d)=>w?'wall-'+'nesw'[d]:'').join(' ')}
